@@ -2,6 +2,25 @@ First we have to talk about the hardware aspects of the project to fully underst
 A separate chapter is dedicated to the wiring and composition of the microcontroller, as it is a hardware component, but of course its construction depends on the program running on it.
 
 ## Table of Contents
+- [Table of Contents](#table-of-contents)
+- [Electric Longboard Hardware](#electric-longboard-hardware)
+  * [1. Longboard Deck, Trucks and Wheels](#1-longboard-deck--trucks-and-wheels)
+    + [Longboard Deck](#longboard-deck)
+    + [Trucks](#trucks)
+    + [Wheels](#wheels)
+  * [2. BLDC Motor and Motor Mount](#2-bldc-motor-and-motor-mount)
+    + [BLDC Motor](#bldc-motor)
+    + [Motor Mount](#motor-mount)
+  * [3. Drivetrain](#3-drivetrain)
+    + [Motor Pulley](#motor-pulley)
+    + [Wheel Pulley](#wheel-pulley)
+    + [Drive Belt](#drive-belt)
+  * [4. FOCBOX Motor Controller (formerly VESC)](#4-focbox-motor-controller--formerly-vesc-)
+    + [BLDC Tool Settings](#bldc-tool-settings)
+  * [5. Battery Pack and BMS](#5-battery-pack-and-bms)
+    + [Battery Pack](#battery-pack)
+    + [BMS](#bms)
+  * [6. Enclosure](#6-enclosure)
 
 ## Electric Longboard Hardware
 When creating a small electric-powered vehicle, such as an electric longboard, there are a few things to consider before buying the components.
