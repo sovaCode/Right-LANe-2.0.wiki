@@ -21,6 +21,7 @@ A separate chapter is dedicated to the wiring and composition of the microcontro
     + [Battery Pack](#battery-pack)
     + [BMS](#bms)
   * [6. Enclosure](#6-enclosure)
+- [External links](#external-links)
 
 ## Electric Longboard Hardware
 When creating a small electric-powered vehicle, such as an electric longboard, there are a few things to consider before buying the components.
@@ -86,3 +87,21 @@ TODO:bms wiring scheme
 
 ### 6. Enclosure
 I designed my own enclosure in Autodesk Fusion 360. It is otherwise a very simple enclosure, but its main property is its compactness. After 3D printing it with an SLA printer, I hand made the openings for the power button, charging port, lights port and motor wires.
+
+***
+
+## External links
+
+Parts list available [here](https://docs.google.com/spreadsheets/d/1Ep3j9flCIXHYJpubb881bOFYdlODEOc4Wuue8AmYcd0/edit?usp=sharing).
+
+
+Getting started:
+- [Best forum for electric skateboards](https://www.electric-skateboard.builders/)
+- [List of commonly known parts](http://www.electric-skateboard.builders/t/new-builder-list-of-known-and-commonly-used-parts/2983)
+- [Guide for building an electric skateboard](https://diyelectricskateboard.com/blogs/diy-electric-skateboard-tutorials/learn-how-to-build-an-electric-longboard-skateboard)
+
+Different calculators and guides:
+- [LiPo battery calculator](http://multicopter.forestblue.nl/lipo_need_calculator.html)
+- [Drivetrain calculator](https://sdp-si.com/eStore/CenterDistanceDesigner)
+- [ESK8 Calculator](http://calc.esk8.it/)
+- [How to choose the right longboard deck](https://www.warehouseskateboards.com/help/Longboard-Skateboard-Decks-Buying-Guide)
