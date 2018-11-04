@@ -1,6 +1,6 @@
 Welcome to the Right-LANe-2.0* wiki!
 
-This wiki is meant to give deeper understanding of the whole project of building a small electric-powered vehicle, such as an electric longboard.
+This wiki is meant to give deeper understanding of the whole project of building a small electric-powered vehicle, such as an electric longboard and can also serve as a build guide.
 
 It is devided in 3 main sections:
 1. Hardware (explains the selection of parts for the prototype)
