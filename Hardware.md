@@ -46,7 +46,7 @@ Altera trucks 180mm came with the deck. It would be ideal to have a pair with sq
 Orangatang Kegel 83A are 80mm wheels with a plastic core. The core features holes which snugly fit a M4 screw, easing the mounting of a 3D printed pulley.
 The size of the wheels is also an important factor regarding riding speed. The greater the diameter of the wheel the faster it spins at a given RPM, compared to a smaller-diameter wheel.
 
-![Kegel](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/kegel.jpg =250x250)
+![Kegel](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/kegel.jpg)
 
 ### 2. BLDC Motor and Motor Mount
 The prototype is a single-wheel drive system. The advantages of such a configuration are the ability to fit a larger, more powerful BLDC motor under the deck and cost efficiency, but the downsides are less traction when accelerating and more stress on the drive belt.
