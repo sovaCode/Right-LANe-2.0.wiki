@@ -88,16 +88,19 @@ FOC is a type of motor communication which utilizes smoother phase modulation ra
 #### BLDC Tool Settings
 VESC based ESCs can be configured precisely using the program called "BLDC tool". My exported configuration can be found in [Miscellaneous](https://github.com/sovaCode/Right-LANe-2.0/upload/master/Miscellaneous) folder.
 
----
-
 There are a few settings that need to be adjusted before the first drive.
 
-Motor max: sets acceleration current limit. My motor is rated up to 80 A, but the default 60 A is strong enough.
-Motor min: sets deceleration current limit - in other words how "strong" the motor breaking is. I went with -40 A, as it is not too strong to throw me off, but I could go even higher.
-Batt max: sets battery current draw limit. It is set to 60 A to match the Motor max, but it can be set lower for lower power. It should not exceed the maximum discharge rate of the battery pack. 
-Batt min: setts regenerative braking limit. I set it to -10 A  to maximize the lifespan of the battery. The values should not exceed the maximum charge rate of the battery pack.
-Battery cutoff start: sets at what voltage the current draw from the batteries should start to decrease to preserve battery lifespan. I set it to 37.
-Battery cutoff end: sets at what voltage the current draw cuts off. I set it to 34 V.
+**Motor max:** sets acceleration current limit. My motor is rated up to 80 A, but the default 60 A is strong enough.
+
+**Motor min:** sets deceleration current limit - in other words how "strong" the motor breaking is. I went with -40 A, as it is not too strong to throw me off, but I could go even higher.
+
+**Batt max:** sets battery current draw limit. It is set to 60 A to match the Motor max, but it can be set lower for lower power. It should not exceed the maximum discharge rate of the battery pack. 
+
+**Batt min:** setts regenerative braking limit. I set it to -10 A  to maximize the lifespan of the battery. The values should not exceed the maximum charge rate of the battery pack.
+
+**Battery cutoff start:** sets at what voltage the current draw from the batteries should start to decrease to preserve battery lifespan. I set it to 37 V.
+
+**Battery cutoff end:** sets at what voltage the current draw cuts off. I set it to 34 V.
 The 2 last values are quite conservative, because at 10 S 5000 mAh I did not want to keep the limits too thigh to improve the range at the expense of battery lifespan as I get about 13 kms as it is.
 
 ### 5. Battery Pack and BMS
