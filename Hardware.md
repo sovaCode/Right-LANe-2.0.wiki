@@ -35,12 +35,18 @@ As with the previous prototype, I decided not to build my own longboard, but rat
 #### Longboard Deck
 APEX SERPENTINE MK II is a flexible half bamboo half maple flex 1 deck. It is a concave deck with raised middle (camber deck). Its shape allows for big enough clearance for the components to be mounted to the bottom.
 
+![Deck](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/apex1.jpg)
+
 #### Trucks
 Altera trucks 180mm came with the deck. It would be ideal to have a pair with square axle, which would allow for easier installation of the motor mount, but instead I rather designed a mount that fits around the round axle nicely.
+
+![Trucks](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/altera.jpg)
 
 #### Wheels
 Orangatang Kegel 83A are 80mm wheels with a plastic core. The core features holes which snugly fit a M4 screw, easing the mounting of a 3D printed pulley.
 The size of the wheels is also an important factor regarding riding speed. The greater the diameter of the wheel the faster it spins at a given RPM, compared to a smaller-diameter wheel.
+
+![Kegel](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/kegel.jpg)
 
 ### 2. BLDC Motor and Motor Mount
 The prototype is a single-wheel drive system. The advantages of such a configuration are the ability to fit a larger, more powerful BLDC motor under the deck and cost efficiency, but the downsides are less traction when accelerating and more stress on the drive belt.
@@ -49,8 +55,12 @@ Another alternative would be a hub motor, which is already embedded in the wheel
 #### BLDC Motor
 Turnigy Aerodrive SK3 - 6374-192KV Brushless Outrunner Motor has 4kW of power and as it is a relatively low kv motor that means it can create a lot of torque when accelerating or driving up the slope. It is suitable for 10 to 12S LiPo battery and handles up to 80A of current.
 
+![BLDC](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/aerodrive.jpg)
+
 #### Motor Mount
 The custom made aluminium mount is designed to hold the motor on the trucks. It is bulky and heavy since it had to be made to withstand the forces the motor puts on the system when accelerating or breaking, while being mounted on a round axle, rather than a square one, which would prevent rotation of the mount.
+
+![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
 
 ### 3. Drivetrain
 The single-wheel drivetrain uses HTD5 pulleys and belt. It features 2.4 reduction ratio.
@@ -70,6 +80,8 @@ Choosing the right electronic speed controller (ESC) might be the most important
 I bought my "VESC" from Enertion. It is called "FOCBOX" and it allows for smooth acceleration and  precise breaking, which are important, because on a skateboard there are no handlebars to lean on in case of a strong acceleration or deceleration.
 It features a Micro-USB connector, which allows it to connect it to the computer and program it via BLDC tool.
 
+![FOCBOX](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/focbox.jpg)
+
 #### BLDC Tool Settings
 TODO
 
@@ -79,14 +91,18 @@ It is important to choose batteries with a relative high voltage to reduce the c
 #### Battery Pack
 The 10S 5000mAh battery pack was made from 2 ZIPPY Compact 5000mAh 5S 25C Lipo Packs connected in series. Their volume is small and with buying a prebuilt pack you avoid soldering the individual battery cells, which can be quite challenging without proper equipment.
 
+![Battery ](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/zippy.jpg)
+
 #### BMS
 To integrate a power delivery system which would allow for charging using a wall charger, a Battery Management System had to be implemented. The circuit also features a 40A overcurrent protection, which was not needed and was bypassed.
 The system charges using a 42V 5A wall charger and it does so in about an hour.  
 
-TODO:bms wiring scheme
+![BMS wiring scheme](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/BMS.jpg)
 
 ### 6. Enclosure
 I designed my own enclosure in Autodesk Fusion 360. It is otherwise a very simple enclosure, but its main property is its compactness. After 3D printing it with an SLA printer, I hand made the openings for the power button, charging port, lights port and motor wires.
+
+![Enclosure](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/Right%20LANe%20cover.png)
 
 ***
 
