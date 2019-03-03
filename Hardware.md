@@ -77,13 +77,28 @@ A wider belt would be more durable but it would introduce more friction in the s
 
 ### 4. FOCBOX Motor Controller (formerly VESC)
 Choosing the right electronic speed controller (ESC) might be the most important step. The first ESC, purposely build for electric skateboards was made by Benjamin Vedder and it was called the VESC. It was an open source project and Vedder's blueprints were the foundation for various iterations from other companies. The VESC has since been patented and companies are not allowed to use the same name, but the principles remain the same.
-I bought my "VESC" from Enertion. It is called "FOCBOX" and it allows for smooth acceleration and  precise breaking, which are important, because on a skateboard there are no handlebars to lean on in case of a strong acceleration or deceleration.
-It features a Micro-USB connector, which allows it to connect it to the computer and program it via BLDC tool.
+I bought my "VESC" from Enertion. It is called "FOCBOX" and it allows for smooth acceleration and  precise breaking, which are important, ason a skateboard there are no handlebars to lean on in case of a strong acceleration or deceleration.
+It features a Micro-USB connector, which allows it to connect it to the computer and program it.
+
+It also allows the user to run their motors in a conventional BLDC mode or in FOC mode. I went with the latter.
+FOC is a type of motor communication which utilizes smoother phase modulation rather than fast switching phases as with BLDC. Therefore the motor generates less noise, run more efficient but reach a bit lower top speed (because there are no voltge spikes) and are more complex than BLDC.
 
 ![FOCBOX](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/focbox.jpg)
 
 #### BLDC Tool Settings
-TODO
+VESC based ESCs can be configured precisely using the program called "BLDC tool". My exported configuration can be found in [Miscellaneous](https://github.com/sovaCode/Right-LANe-2.0/upload/master/Miscellaneous) folder.
+
+---
+
+There are a few settings that need to be adjusted before the first drive.
+
+Motor max: sets acceleration current limit. My motor is rated up to 80 A, but the default 60 A is strong enough.
+Motor min: sets deceleration current limit - in other words how "strong" the motor breaking is. I went with -40 A, as it is not too strong to throw me off, but I could go even higher.
+Batt max: sets battery current draw limit. It is set to 60 A to match the Motor max, but it can be set lower for lower power. It should not exceed the maximum discharge rate of the battery pack. 
+Batt min: setts regenerative braking limit. I set it to -10 A  to maximize the lifespan of the battery. The values should not exceed the maximum charge rate of the battery pack.
+Battery cutoff start: sets at what voltage the current draw from the batteries should start to decrease to preserve battery lifespan. I set it to 37.
+Battery cutoff end: sets at what voltage the current draw cuts off. I set it to 34 V.
+The 2 last values are quite conservative, because at 10 S 5000 mAh I did not want to keep the limits too thigh to improve the range at the expense of battery lifespan as I get about 13 kms as it is.
 
 ### 5. Battery Pack and BMS
 It is important to choose batteries with a relative high voltage to reduce the current flow. I also wanted to integrate the charging circuit to ease the operation of charging the battery pack.
@@ -100,7 +115,7 @@ The system charges using a 42V 5A wall charger and it does so in about an hour.
 ![BMS wiring scheme](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/BMS.jpg)
 
 ### 6. Enclosure
-I designed my own enclosure in Autodesk Fusion 360. It is otherwise a very simple enclosure, but its main property is its compactness. After 3D printing it with an SLA printer, I hand made the openings for the power button, charging port, lights port and motor wires.
+I designed my own enclosure in Autodesk Fusion 360. It is otherwise a very simple enclosure, but its main property is its compactness. After 3D printing it with an SLA printer, I hand made the openings for the power button, charging port, lights port and motor wires. The 3d model can be found in [Miscellaneous](https://github.com/sovaCode/Right-LANe-2.0/upload/master/Miscellaneous) folder.
 
 ![Enclosure](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/Right%20LANe%20cover.png)
 
