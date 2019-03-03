@@ -118,7 +118,7 @@ The system charges using a 42V 5A wall charger and it does so in about an hour.
 ![BMS wiring scheme](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/BMS.jpg)
 
 ### 6. Enclosure
-I designed my own enclosure in Autodesk Fusion 360. It is otherwise a very simple enclosure, but its main property is its compactness. After 3D printing it with an SLA printer, I hand made the openings for the power button, charging port, lights port and motor wires. The 3d model can be found in [Miscellaneous](https://github.com/sovaCode/Right-LANe-2.0/upload/master/Miscellaneous) folder.
+I designed my own enclosure in Autodesk Fusion 360. It is otherwise a very simple enclosure, but its main property is its compactness. After 3D printing it with an SLA printer, I hand made the openings for the power button, charging port, lights port and motor wires. The 3D model can be found in [Miscellaneous](https://github.com/sovaCode/Right-LANe-2.0/upload/master/Miscellaneous) folder.
 
 ![Enclosure](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/Right%20LANe%20cover.png)
 
