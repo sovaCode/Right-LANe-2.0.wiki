@@ -1,6 +1,6 @@
 Welcome to the Right-LANe-2.0* wiki!
 
-![Right Lane logo](Right-LANe-2.0/Images/RL logo.png)
+![Right Lane logo](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/RL%20logo.png)
 
 This wiki is meant to give deeper understanding of the whole project of building a small electric-powered vehicle, such as an electric longboard and can also serve as a build guide**.
 
