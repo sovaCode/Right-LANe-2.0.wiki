@@ -21,6 +21,7 @@ A separate chapter is dedicated to the wiring and composition of the microcontro
     + [Battery Pack](#battery-pack)
     + [BMS](#bms)
   * [6. Enclosure](#6-enclosure)
+- [Complete schematic](#complete-schematic)
 - [External links](#external-links)
 
 ## Electric Longboard Hardware
@@ -113,7 +114,7 @@ The 10S 5000mAh battery pack was made from 2 ZIPPY Compact 5000mAh 5S 25C Lipo P
 
 #### BMS
 To integrate a power delivery system which would allow for charging using a wall charger, a Battery Management System had to be implemented. The circuit also features a 40A overcurrent protection, which was not needed and was bypassed.
-The system charges using a 42V 5A wall charger and it does so in about an hour.  
+The system charges using a 42V 5A wall charger and it does so in about an hour. Between the BMS and FOCBOX I put an antispark swith to turn on/off the board but still allow it to charge when it is turned off.
 
 ![BMS wiring scheme](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/BMS.jpg)
 
@@ -121,6 +122,10 @@ The system charges using a 42V 5A wall charger and it does so in about an hour.
 I designed my own enclosure in Autodesk Fusion 360. It is otherwise a very simple enclosure, but its main property is its compactness. After 3D printing it with an SLA printer, I hand made the openings for the power button, charging port, lights port and motor wires. The 3D model can be found in [Miscellaneous](https://github.com/sovaCode/Right-LANe-2.0/upload/master/Miscellaneous) folder.
 
 ![Enclosure](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/Right%20LANe%20cover.png)
+
+## Complete schematic
+
+![Complete](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/complete.png)
 
 ***
 
