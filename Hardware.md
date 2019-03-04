@@ -61,7 +61,7 @@ Turnigy Aerodrive SK3 - 6374-192KV Brushless Outrunner Motor has 4kW of power an
 #### Motor Mount
 The custom made aluminium mount is designed to hold the motor on the trucks. It is bulky and heavy since it had to be made to withstand the forces the motor puts on the system when accelerating or breaking, while being mounted on a round axle, rather than a square one, which would prevent rotation of the mount.
 
-![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
+![Mount](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/mount.jpg)
 
 ### 3. Drivetrain
 The single-wheel drivetrain uses HTD5 pulleys and belt. It features 2.4 reduction ratio.
