@@ -59,7 +59,7 @@ Every time the values are received successfully, the time of completion is recor
 After every successful transmission, the voltage at the analog input, connected to the voltage divider, is read, to determine the voltage of the skateboard battery pack and the value is then sent as a custom ACK payload to the remote control.
 
 #### b) Remote control Arduino
-Every 20ms remote control user inputs are read. The values are written to the data structure "data" and sent to the receiver. It is then expected to receive an ACK response from the board, with the battery pack voltage as a custom payload. The voltage is displayed on the remote control using 4 LEDs. If the connection to the board is lost, a indicator LED lights up. The remote also features a safety switch, which need to be held down in order to read the throttle joystick input. If the button is released the throttle is set to neutral.
+Every 20 ms remote control user inputs are read. The values are written to the data structure "data" and sent to the receiver. It is then expected to receive an ACK response from the board, with the battery pack voltage as a custom payload. The voltage is displayed on the remote control using 4 LEDs. If the connection to the board is lost, a indicator LED lights up. The remote also features a safety switch, which need to be held down in order to read the throttle joystick input. If the button is released the throttle is set to neutral.
 
 ---
 
@@ -69,4 +69,4 @@ The setNeutral() is an interrupt function, triggered by the falling edge of the 
 
 The readLightButton() is used to check the "C" button state. Every time the button is pressed, another lights combination is chosen. User can choose between 3 combinations: only back light on, both lights on and both lights off.
 
-The readBattery() displays the battery level received from the custom ACK payload from the board. 4 lights on the remote control represent different voltage levels: green(>40V), yellow(>37V), orange(>35V), red(<35V).
+The readBattery() displays the battery level received from the custom ACK payload from the board. 4 lights on the remote control represent different voltage levels: green(>40 V), yellow(>37 V), orange(>35 V), red(<35 V).
