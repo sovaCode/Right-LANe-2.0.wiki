@@ -27,8 +27,10 @@ The module communicates with the microcontroller using the SPI communication pro
 ### a) Skateboard microcontroller circuit
 I wanted for my circuit inside the electric longboard to be able to receive data from the remote control for the throttle/break values and sending it to the FOCBOX and to receive data for front/back light control.
 It also had to be able to send out the information about battery voltage to the remote, to let the user know, how much energy is still left.
+The circuit draws 40-50 mA of currect. 
 
 ![Receiver](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/receiver.png)
+![Transmitter-proto](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/R.jpg)
 
 #### PWM for the FOCBOX and power delivery
 PPM connector from the FOCBOX is used to supply the 5 V for the circuit and to receive the throttle/break PWM signal from the microcontroller.
@@ -48,8 +50,10 @@ If we apply 42 V in front of the fist two resistor and connect the third one to 
 ### b) Remote controller microcontroller circuit
 I have seen some people online using the Nintendo Wii Nunchuk as a remote control and decided to give it a chance myself. Its compact size and ergonomic shape make it ideal for holding, and two additional buttons alongside the joystick give us enough inputs to control acceleration/deceleration, lights and cruise control. It, of course, also saved me an effort of creating the housing of the remote by myself.
 The circuitry inside was replaced with the Arduino, NRF24L01+, 134N3P battery charging and step up module board, some LEDs and a power switch, but the buttons and the joystick were left in.
+The circuit draws 40-45 mA of currect.
 
 ![Transmitter](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/transmitter.png)
+![Transmitter-proto](https://github.com/sovaCode/Right-LANe-2.0/blob/master/Images/T-proto.jpg)
 
 #### Joystick and buttons 
 The joystick is used to control throttle/break. It is made of two variable resistors. I only utilized the vertical one by connecting it to VCC, ground and the analog input A0.
